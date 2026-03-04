@@ -23,4 +23,12 @@ Criar um arquivo `docker-compose.yml` para levantar um servidor Apache (httpd) e
    docker-compose up -d
    ```
 4. Acesse no navegador: http://localhost:8080
+
+## Como parar o projeto
+
+Para encerrar a execução do container e liberar os recursos da sua máquina, certifique-se de estar na raiz do projeto e execute o comando abaixo no seu terminal:
+
+```bash
+docker-compose down
+```
 ---
